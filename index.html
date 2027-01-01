@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f4e9">
+    <meta name="description" content="Tap the tomato for a New Year’s surprise.">
+    <title>Midnight Tomato · A New Year’s Card</title>
+    <link rel="icon" href="assets/tomato.webp" type="image/webp">
+    <link rel="preload" as="image" href="assets/puree-seeds.webp">
+    <link rel="stylesheet" href="styles.css">
+    <script src="seed-layout.js" defer></script>
+    <script src="card.js" defer></script>
+  </head>
+  <body>
+    <div class="night" aria-hidden="true"></div>
+    <main class="card">
+      <div class="still-life">
+        <div class="halo" aria-hidden="true"></div>
+        <div class="shadow" aria-hidden="true"></div>
+        <button class="tomato" type="button" aria-label="Burst the tomato to reveal the New Year’s greeting" aria-controls="greeting">
+          <img src="assets/tomato.webp" width="1254" height="1254" alt="" fetchpriority="high" draggable="false">
+        </button>
+      </div>
+
+      <div class="splash" aria-hidden="true">
+        <img src="assets/puree.webp" width="1254" height="1254" alt="" draggable="false">
+      </div>
+
+      <section class="greeting" id="greeting" aria-labelledby="greeting-title" inert>
+        <h1 class="visually-hidden" id="greeting-title" tabindex="-1">Happy New Year!</h1>
+        <button class="replay" type="button" aria-label="Replay"><span aria-hidden="true">↻</span></button>
+      </section>
+    </main>
+  </body>
+</html>
